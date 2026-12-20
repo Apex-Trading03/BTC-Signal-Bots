@@ -6,7 +6,7 @@ Telegram bots that send Bitcoin market signals, built by Kenneth Seegers (Apex T
 
 - **BTC/EUR bot** — signals for the BTC/EUR pair — **€99**
 - **BTC/USD bot** — signals for the BTC/USD pair — **€99**
-- Third bot — details coming soon — **€99**
+- **BTC/USD + BTC/EUR combo bot** — signals for both pairs in one bot — **€99**
 
 Price: **€99 per bot** (one-time).
 
