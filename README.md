@@ -18,7 +18,9 @@ Price: **€99 per bot** (one-time).
 
 ## How to buy
 
-Payment link coming soon. Send a message to get access. After payment you receive the bot access / private repository invite.
+**Buy here: https://highroller1.gumroad.com/l/pvredq**
+
+Choose your bot version at checkout. After payment you receive the Telegram bot access / invite.
 
 ## Disclaimer
 
